@@ -70,4 +70,20 @@ export const certi = [
     label: 'CPD (Continuing Professional Development)',
     img: 'cpd.jpg',
   },
+  {
+    id: 15,
+    label:
+      'Interactive Teaching and Visual Design for the Classroom with Canva Education',
+    img: 'DikshaCanvaCert.png',
+  },
+  {
+    id: 16,
+    label: 'Critical Thinking in the AI Era',
+    img: 'CriticalThinkingIntheAIEra.png',
+  },
+  {
+    id: 17,
+    label: 'Strategic Planning in the AI Age',
+    img: 'StrategicPlanningIntheAIAge.png',
+  },
 ]
