@@ -1,7 +1,12 @@
-import React from "react";
+import React from 'react'
 
 function Subjects() {
-  const subjects = ["Business Studies", "Marketing", "English"];
+  const subjects = [
+    'Business Studies',
+    'Marketing',
+    'English',
+    'Social Science',
+  ]
   return (
     <section id="subjects" className="p-10 bg-base-200">
       <h2 className="text-3xl font-bold text-center mb-6">Subjects Handled</h2>
@@ -14,7 +19,7 @@ function Subjects() {
         ))}
       </div>
     </section>
-  );
+  )
 }
 
-export default Subjects;
+export default Subjects
