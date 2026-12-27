@@ -17,10 +17,10 @@ export const professionalExperience = [
     id: '2',
     duration: '2017 - 2025',
     school: 'MAHARISHI VIDYA MANDIR, AVIGNA CELESTE',
-    designation: 'Primary & Secondary',
+    designation: 'Primary, Middle & Secondary',
     roles: [
       'Plan and deliver interactive lessons in Business Studies and Marketing for Classes XI–XII.',
-      'Taught core subjects such as English/Maths/EVS/General Studies Hindi in Primary Department.',
+      'Taught core subjects such as English/Maths/EVS/General Studies Hindi in Primary and Middle Department.',
       'Design curriculum-based assessments, case studies, and projects to evaluate student performance.',
       'Mentor students for academic competitions, business fests, and entrepreneurship clubs.',
       'Use real-life case studies and digital tools to make learning industry-relevant.',
