@@ -86,4 +86,9 @@ export const certi = [
     label: 'Strategic Planning in the AI Age',
     img: 'StrategicPlanningIntheAIAge.png',
   },
+  {
+    id: 18,
+    label: 'Innovative Teaching Practice',
+    img: 'Upeducators-cpd.png',
+  },
 ]
