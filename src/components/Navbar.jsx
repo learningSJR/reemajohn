@@ -1,4 +1,5 @@
-import React from "react";
+import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Navbar() {
   return (
@@ -8,6 +9,9 @@ function Navbar() {
       </div>
 
       <div className="hidden md:flex gap-3">
+        <Link to="/certification" className="btn btn-ghost">
+          Certifications
+        </Link>
         <a href="#about" className="btn btn-ghost">
           About
         </a>
@@ -22,7 +26,7 @@ function Navbar() {
         </a>
       </div>
     </div>
-  );
+  )
 }
 
-export default Navbar;
+export default Navbar
